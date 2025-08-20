@@ -1,0 +1,10 @@
+Flask
+selenium
+webdriver-manager
+spacy
+PyPDF2
+python-docx
+scikit-learn
+beautifulsoup4
+requests
+lxml

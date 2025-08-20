@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Recommendation</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="#">AI Job Recommendation</a>
+        </div>
+    </nav>
+    
+    <div class="container text-center">
+        <h2 class="mb-4">Upload Your Resume</h2>
+        <div class="card p-4 shadow-sm">
+            <form method="POST" enctype="multipart/form-data">
+                <input type="file" name="resume" class="form-control mb-3" accept=".pdf,.docx" required>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

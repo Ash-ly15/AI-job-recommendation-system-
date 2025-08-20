@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Recommendations</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="#">Job Recommendations</a>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h2 class="mb-4 text-center">Your Job Matches</h2>
+        
+        {% if jobs %}
+            <div class="row">
+                {% for job in jobs %}
+                <div class="col-md-4">
+                    <div class="card mb-4 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a href="{{ job.url }}" target="_blank">{{ job.title }}</a>
+                            </h5>
+                            <p class="card-text"><strong>{{ job.company }}</strong></p>
+                            <p class="text-muted">{{ job.location }}</p>
+                            <a href="{{ job.url }}" target="_blank" class="btn btn-primary btn-sm">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p class="text-center text-danger">No job recommendations found.</p>
+        {% endif %}
+    </div>
+</body>
+</html>
